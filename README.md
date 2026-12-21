@@ -23,7 +23,7 @@ for it once.
 - Mouse wheel: zoom in time. Drag: move. Point at a mark to read its row, its note, its loudness and its time.
 - Shift + drag across the lanes chooses a loop, and Play repeats it. **Save menu** (next to Play) saves the loop at the
   Speed chosen: as a video with the sound, the video alone, the sound alone (a WAV file) or the notes as a MIDI file, as
-  you tick. A video or a sound file is at most 300 s long (the loop divided by the Speed). Chrome is the browser tried.
+  you tick. A video or a sound file is at most 1800 s (30 minutes) long (the loop divided by the Speed). Chrome is the browser tried.
 
 ## The data, and what was done to them
 
